@@ -3,7 +3,7 @@ let timeElement = document.querySelector("h1");
 let setButton = document.querySelector("button");
 let contentBox = document.querySelector(".content-box");
 let alarmTime;
-let rington= new Audio("rington.mp3");
+let rington= new Audio("Heart Touching Flute.mp3");
 
 // Run loop for hours
 for (let i = 12; i > 0; i--) {
@@ -65,8 +65,8 @@ setButton.addEventListener("click", () => {
         contentBox.classList.remove("disabled");
         setButton.innerText = "Set Alarm";
         alarmTime = null;
-        ringtones.pause();
-        ringtones.currentTime = 0;
+        rington.pause();
+        rington.currentTime = 0;
     } else {
         setAlarm();
     }
